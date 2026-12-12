@@ -1,4 +1,4 @@
 interface:
   default_prompt: 'Use $clarify-engineering-task for the current task.'
-  display_name: 'clarify-engineering-task'
+  display_name: 'GHOST: Clarify Engineering Task'
   short_description: 'Define requirements, scope and success criteria'

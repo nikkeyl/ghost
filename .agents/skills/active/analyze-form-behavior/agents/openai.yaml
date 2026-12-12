@@ -1,4 +1,4 @@
 interface:
   default_prompt: 'Use $analyze-form-behavior for the current task.'
-  display_name: 'analyze-form-behavior'
+  display_name: 'GHOST: Analyze Form Behavior'
   short_description: 'Analyze native form behavior and ownership'

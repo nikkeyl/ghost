@@ -1,4 +1,4 @@
 interface:
   default_prompt: 'Use $analyze-build-pipeline for the current task.'
-  display_name: 'analyze-build-pipeline'
+  display_name: 'GHOST: Analyze Build Pipeline'
   short_description: 'Analyze source-to-artifact build stages'

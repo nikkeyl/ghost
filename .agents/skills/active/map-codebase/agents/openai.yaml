@@ -1,4 +1,4 @@
 interface:
   default_prompt: 'Use $map-codebase for the current task.'
-  display_name: 'map-codebase'
+  display_name: 'GHOST: Map Codebase'
   short_description: 'Map repository ownership and execution paths'

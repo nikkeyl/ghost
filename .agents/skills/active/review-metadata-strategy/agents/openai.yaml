@@ -1,4 +1,4 @@
 interface:
   default_prompt: 'Use $review-metadata-strategy for the current task.'
-  display_name: 'review-metadata-strategy'
+  display_name: 'GHOST: Review Web Metadata Strategy'
   short_description: 'Review web metadata and rendering ownership'

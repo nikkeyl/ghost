@@ -1,4 +1,4 @@
 interface:
   default_prompt: 'Use $debug-systematically for the current task.'
-  display_name: 'debug-systematically'
+  display_name: 'GHOST: Debug Systematically'
   short_description: 'Reproduce failures and test root-cause hypotheses'

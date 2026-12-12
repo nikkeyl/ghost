@@ -1,4 +1,4 @@
 interface:
   default_prompt: 'Use $review-code-change for the current task.'
-  display_name: 'review-code-change'
+  display_name: 'GHOST: Review Code Changes'
   short_description: 'Review diffs for defects, risk and scope drift'

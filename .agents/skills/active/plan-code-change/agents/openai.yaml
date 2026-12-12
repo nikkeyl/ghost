@@ -1,4 +1,4 @@
 interface:
   default_prompt: 'Use $plan-code-change for the current task.'
-  display_name: 'plan-code-change'
+  display_name: 'GHOST: Plan Code Changes'
   short_description: 'Plan bounded changes before implementation'
