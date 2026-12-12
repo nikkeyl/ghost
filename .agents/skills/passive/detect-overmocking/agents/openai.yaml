@@ -1,4 +1,4 @@
 interface:
   display_name: 'GHOST: Detect Overmocking'
   short_description: 'Check whether mocks bypass the contract being tested'
-  default_prompt: 'Use $detect-overmocking to check the current task for relevant signals.'
+  default_prompt: 'Use $detect-overmocking for the current task.'

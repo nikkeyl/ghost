@@ -1,4 +1,4 @@
 interface:
   display_name: 'GHOST: Find Unnecessary Changes'
   short_description: 'Find unrelated edits and scope drift in a diff'
-  default_prompt: 'Use $find-unnecessary-changes to check the current task for relevant signals.'
+  default_prompt: 'Use $find-unnecessary-changes for the current task.'

@@ -1,4 +1,4 @@
 interface:
   display_name: 'GHOST: Check Task Completeness'
   short_description: 'Check delivered outcomes against task requirements'
-  default_prompt: 'Use $check-task-completeness to check the current task for relevant signals.'
+  default_prompt: 'Use $check-task-completeness for the current task.'

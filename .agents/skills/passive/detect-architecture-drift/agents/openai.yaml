@@ -1,4 +1,4 @@
 interface:
   display_name: 'GHOST: Detect Architecture Drift'
   short_description: 'Check changes against ownership and layer boundaries'
-  default_prompt: 'Use $detect-architecture-drift to check the current task for relevant signals.'
+  default_prompt: 'Use $detect-architecture-drift for the current task.'

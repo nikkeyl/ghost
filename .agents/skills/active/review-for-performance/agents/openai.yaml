@@ -1,4 +1,4 @@
 interface:
-  default_prompt: 'Use $review-for-performance to audit performance, JS/CSS usage and request ownership; optimize within the authorized scope.'
+  default_prompt: 'Use $review-for-performance to audit JS/CSS and requests.'
   display_name: 'GHOST: Review and Optimize Performance'
   short_description: 'Audit JS/CSS usage, request ownership and performance'
