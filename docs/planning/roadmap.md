@@ -5,7 +5,7 @@ Reviewed: 2026-11-06 against repository baseline `82af2d6`.
 Content update: 2026-11-12. The [gist integration](../history/gist-integration.md)
 extends existing code-style, reasoning and verification owners. It adds one
 on-demand developer-verification knowledge file and no new skill or tracker
-workflow. Current catalog: 8 rules, 17 knowledge files, 24 active skills,
+workflow. Current catalog: 9 rules, 17 knowledge files, 24 active skills,
 9 passive detectors and 8 templates. Runtime behavioral gates remain open;
 the historical checks below retain their original versions and scope.
 

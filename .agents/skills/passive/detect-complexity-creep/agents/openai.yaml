@@ -1,0 +1,4 @@
+interface:
+  display_name: 'GHOST: Detect Unnecessary Complexity'
+  short_description: 'Find added complexity without a demonstrated need'
+  default_prompt: 'Use $detect-complexity-creep to check the current task for relevant signals.'

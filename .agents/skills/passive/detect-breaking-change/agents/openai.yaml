@@ -1,0 +1,4 @@
+interface:
+  display_name: 'GHOST: Detect Breaking Changes'
+  short_description: 'Check public contracts for incompatible changes'
+  default_prompt: 'Use $detect-breaking-change to check the current task for relevant signals.'

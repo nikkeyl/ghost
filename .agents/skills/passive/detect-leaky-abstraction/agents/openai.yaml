@@ -1,0 +1,4 @@
+interface:
+  display_name: 'GHOST: Detect Leaky Abstractions'
+  short_description: 'Find consumers coupled to hidden implementation details'
+  default_prompt: 'Use $detect-leaky-abstraction to check the current task for relevant signals.'

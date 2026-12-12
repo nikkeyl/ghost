@@ -83,8 +83,16 @@ jobs:
 
             mv "$DIRECTORY/.agents/AGENTS.md" "$DIRECTORY/AGENTS.md"
             mv "$DIRECTORY/.agents/skills/README.md" "$DIRECTORY/.agents/skills.md"
-            mv "$DIRECTORY/.agents/skills/passive" "$DIRECTORY/.agents/detectors"
-            mv "$DIRECTORY/.agents/skills/active" "$DIRECTORY/skills"
+            mkdir "$DIRECTORY/skills"
+
+            for GROUP in active passive; do
+              for SKILL in "$DIRECTORY/.agents/skills/$GROUP"/*; do
+                test ! -e "$DIRECTORY/skills/$(basename "$SKILL")"
+                mv "$SKILL" "$DIRECTORY/skills/"
+              done
+
+              rmdir "$DIRECTORY/.agents/skills/$GROUP"
+            done
 
             rmdir "$DIRECTORY/.agents/skills"
 
@@ -121,9 +129,10 @@ jobs:
           @AGENTS.md
 
           Use the native Skill tool for matching procedures exposed in
-          `.claude/skills/`. The portable source is `.agents/skills/active/` in a
+          `.claude/skills/`. The portable source has active and passive groups in a
           checkout; the Claude release contains ordinary skill directories at the
-          native path. Keep passive detectors outside the native procedure catalog.
+          native path. Both active procedures and passive checks are discoverable;
+          use each passive check only for its matching signal or explicit request.
 
           If the native catalog is unavailable, report the missing integration
           before using direct file reads as a fallback. Do not claim a native
@@ -137,7 +146,7 @@ jobs:
 
           Use `activate_skill` for matching procedures discovered in
           `.gemini/skills/`. Honor the host's activation consent. Keep passive
-          signals as on-demand references and distinguish discovery from execution.
+          checks on demand and distinguish discovery from execution.
           GEMINI
             elif [ "$AGENT" = cursor ]; then
               cat > "$DIRECTORY/$LOADER" <<'CURSOR'
@@ -171,15 +180,25 @@ jobs:
               ! -name runtime-adapters-and-context-budget.md -exec \
               sed -i.bak \
                 -e "s|.agents/skills/active/|$SKILLS/|g" \
-                -e 's|.agents/skills/passive/|.agents/detectors/|g' \
+                -e "s|.agents/skills/passive/|$SKILLS/|g" \
                 -e 's|.agents/skills/README.md|.agents/skills.md|g' \
                 -e "s|\.agents/skills/|$SKILLS/|g" \
                 -e "s|\.agents/skills\([^./a-zA-Z0-9_-]\)|$SKILLS\1|g" \
                 -e "s|\.agents/skills$|$SKILLS|g" \
                 -e 's|skills/active/|skills/|g'  \
-                -e 's|skills/passive/|detectors/|g' {} +
+                -e 's|skills/passive/|skills/|g' {} +
 
             find "$DIRECTORY" -name '*.bak' -delete
+
+            for GROUP in active passive; do
+              for SKILL in .agents/skills/$GROUP/*; do
+                test -f "$DIRECTORY/$SKILLS/$(basename "$SKILL")/SKILL.md"
+              done
+            done
+
+            test ! -d "$DIRECTORY/$SKILLS/active"
+            test ! -d "$DIRECTORY/$SKILLS/passive"
+            test ! -d "$DIRECTORY/.agents/detectors"
 
             (cd "$RUNNER_TEMP" && zip -qr "$NAME.zip" "$NAME")
           done

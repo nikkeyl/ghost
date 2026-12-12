@@ -43,6 +43,12 @@ for each host.
 
 ## Passive
 
+All nine checks are exposed as native skills in release packages, alongside the
+24 active procedures. `active` and `passive` group the portable source; they do
+not restrict which skills are available to the user. The loader owns explicit
+trigger-to-file routing. Passive checks remain bounded checks, not background
+processes or automatically launched active workflows.
+
 | Detector                    | Signal                                                                                                                              |
 | --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
 | `check-ci-impact`           | Check whether a change affects CI triggers, job dependencies, tools, permissions, required checks, caches, or artifact publication. |

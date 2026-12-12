@@ -70,8 +70,8 @@ loading:
 | Runtime        | Always-loaded entry point      | Skill discovery                                            | GHOST adapter responsibility                                                             |
 | -------------- | ------------------------------ | ---------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
 | Codex          | `AGENTS.md`                    | `.agents/skills/`                                          | Keep the root loader compact; use the canonical tree directly                            |
-| Claude Code    | `CLAUDE.md`                    | host skills directory, normally `.claude/skills/`          | Keep `CLAUDE.md` short; project active skills into the host directory when needed        |
-| Cursor         | `.cursor/rules/`               | `.cursor/skills/`                                          | Project the portable rules and active skills; do not duplicate their bodies              |
+| Claude Code    | `CLAUDE.md`                    | host skills directory, normally `.claude/skills/`          | Keep `CLAUDE.md` short; project all skills into the host directory when needed           |
+| Cursor         | `.cursor/rules/`               | `.cursor/skills/`                                          | Project the portable rules and skills; do not duplicate their bodies                     |
 | GitHub Copilot | repository custom instructions | `.agents/skills/`, `.github/skills/`, or `.claude/skills/` | Prefer the canonical `.agents/skills/` location and keep simple global guidance separate |
 | Gemini CLI     | `GEMINI.md`                    | `.agents/skills/` or `.gemini/skills/`                     | Keep `GEMINI.md` as a loader and expose the canonical skills directly when supported     |
 | OpenCode       | `AGENTS.md`                    | `.agents/skills/` or `.claude/skills/`                     | Use the canonical tree directly and preserve the existing loader contract                |
@@ -81,13 +81,12 @@ against the runtime version before adding a projection. The portable
 skill body, description, trigger, verification contract, and knowledge
 boundaries remain unchanged across hosts.
 
-Passive detectors require special handling. Hosts generally discover
-`SKILL.md` files as invocable skills and do not automatically understand
-the distinction between GHOST's active procedures and passive signals.
-Keep the passive directory separate in the core; expose a detector
-through a host hook, CI check, explicit policy, or non-invocable
-projection when the host supports one. Never solve this by copying
-passive detectors into the active index.
+Passive detectors require explicit routing. Hosts discover `SKILL.md` files as
+invocable skills; GHOST's `kind: passive` describes a bounded check, not a
+runtime background service. Keep `active` and `passive` source groups, but
+project both into the same flat native catalog. The portable loader maps
+conditions to each detector file; read only matching bodies and escalate only
+on material findings. Catalog visibility does not prove execution.
 
 P0 completion means that the same representative workflows can be routed
 and verified on every target: understand a change, review a form or
@@ -127,9 +126,11 @@ Install one profile per project; do not combine profiles.
 | Gemini CLI     | `.gemini/skills/`   | `GEMINI.md` imports `AGENTS.md`   |
 | OpenCode       | `.opencode/skills/` | `AGENTS.md`                       |
 
-Every profile contains ordinary files, a flat native active catalog,
-shared rules/knowledge/templates under `.agents`, an index at
-`.agents/skills.md` and passive references at `.agents/detectors/`.
+Every profile contains ordinary files, a flat native catalog of all 33 skills
+(24 active procedures and 9 passive checks), shared rules/knowledge/templates
+under `.agents`, and an index at `.agents/skills.md`. There is no separate
+installed detector tree. Source grouping is preserved by `kind` metadata,
+not by installed parent directories.
 The build rewrites authoring paths in operational files to installed
 paths. This cross-host reference retains its authoring examples.
 Codex alone receives `agents/openai.yaml` UI metadata. UI appearance

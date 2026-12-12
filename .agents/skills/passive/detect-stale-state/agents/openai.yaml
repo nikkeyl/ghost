@@ -1,0 +1,4 @@
+interface:
+  display_name: 'GHOST: Detect Stale State'
+  short_description: 'Check state and async results against their source of truth'
+  default_prompt: 'Use $detect-stale-state to check the current task for relevant signals.'

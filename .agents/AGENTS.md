@@ -28,11 +28,47 @@ copy of the engineering rules.
    compare the result with those requirements, including module ownership;
    successful formatting alone does not prove architectural compliance.
 
-1. Keep passive detectors lightweight; escalate only on a material finding.
+1. Apply the passive check routing below. Load only matching checks; keep
+   them lightweight and escalate only on a material finding. Explicitly
+   requested checks may also be invoked as skills.
 
 1. Read knowledge files only when the task needs the corresponding mental model.
 
 1. Finish with evidence-backed verification and an explicit uncertainty report.
+
+## Passive check routing
+
+These are instructions to apply during matching work, not background processes.
+Keep their `kind: passive` role even when the host lists them alongside active
+skills. Read the matching `SKILL.md` before applying a check. Do not preload
+all detectors or start every workflow they reference.
+
+- Source paths, scripts, dependencies, build configuration, or CI change:
+  `.agents/skills/passive/check-ci-impact/SKILL.md`.
+
+- Before an engineering completion report or handover:
+  `.agents/skills/passive/check-task-completeness/SKILL.md`.
+
+- Ownership, layers, dependencies, shared state, or module placement change:
+  `.agents/skills/passive/detect-architecture-drift/SKILL.md`.
+
+- Public contracts, exports, props, routes, schemas, or behavior change:
+  `.agents/skills/passive/detect-breaking-change/SKILL.md`.
+
+- Implementation or refactoring adds abstractions, modes, or dependencies:
+  `.agents/skills/passive/detect-complexity-creep/SKILL.md`.
+
+- API, component, Hook, or module boundaries change:
+  `.agents/skills/passive/detect-leaky-abstraction/SKILL.md`.
+
+- Tests, mocks, or integration boundaries change:
+  `.agents/skills/passive/detect-overmocking/SKILL.md`.
+
+- State, props, Effects, subscriptions, caching, or asynchronous UI changes:
+  `.agents/skills/passive/detect-stale-state/SKILL.md`.
+
+- During implementation or review of a diff:
+  `.agents/skills/passive/find-unnecessary-changes/SKILL.md`.
 
 ## Directory contract
 
@@ -40,7 +76,7 @@ copy of the engineering rules.
 
 - `.agents/skills/active/` — deliberate engineering procedures.
 
-- `.agents/skills/passive/` — background detectors and guards.
+- `.agents/skills/passive/` — conditional, signal-oriented checks.
 
 - `.agents/knowledge/` — reusable source-derived mental models and boundaries.
 

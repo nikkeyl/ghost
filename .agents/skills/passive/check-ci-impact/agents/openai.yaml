@@ -1,0 +1,4 @@
+interface:
+  display_name: 'GHOST: Check CI Impact'
+  short_description: 'Check workflow triggers, jobs and artifact paths'
+  default_prompt: 'Use $check-ci-impact to check the current task for relevant signals.'
