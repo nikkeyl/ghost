@@ -35,7 +35,7 @@ for each host.
 | `review-component-boundaries`      | Review React component responsibilities, state ownership, public props, composition, dependencies, and client/server boundaries.       |
 | `review-component-consistency`     | Compare related components against an established design-system contract across API, variants, semantics, styling, and interaction.    |
 | `review-for-accessibility`         | Review a scoped change for accessibility defects using semantics, keyboard, focus, assistive output, and applicable visual behavior.   |
-| `review-for-performance`           | Review a scoped change for performance risks by tracing work, resource cost, affected user paths, and available measurements.          |
+| `review-for-performance`           | Audit performance, browser JS/CSS usage and request ownership; verify authorized optimizations with measurements.                      |
 | `review-metadata-strategy`         | Review route-level document metadata, indexing directives, localized URL relationships, social previews, and structured data.          |
 | `update-documentation`             | Create or revise technical Markdown, engineering notes, and prose while preserving facts, audience needs, and repository format.       |
 | `verify-before-claiming`           | Check engineering claims against current evidence, execution scope, and known limits before reporting them as established or complete. |

@@ -1,4 +1,4 @@
 interface:
-  default_prompt: 'Use $review-for-performance for the current task.'
-  display_name: 'GHOST: Review Performance'
-  short_description: 'Review performance risks with measurable evidence'
+  default_prompt: 'Use $review-for-performance to audit performance, JS/CSS usage and request ownership; optimize within the authorized scope.'
+  display_name: 'GHOST: Review and Optimize Performance'
+  short_description: 'Audit JS/CSS usage, request ownership and performance'
