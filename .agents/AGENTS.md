@@ -15,6 +15,11 @@ copy of the engineering rules.
    rules when their scope matches; source edits also require
    `.agents/rules/code-style.md`.
 
+1. For TypeScript, React, Next.js, and browser implementation or review,
+   read `.agents/rules/modern-frontend.md`. Use supported, version-compatible
+   approaches and respect its bounded compatibility exceptions and migration
+   scope.
+
 1. Select at most five active skills and traverse at most two skill-graph hops.
    Prefer the host's native skill invocation when available. Read the selected
    body before applying it; merely listing a skill is not activation.
