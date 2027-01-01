@@ -6,7 +6,7 @@
       "name": "ghost",
       "devDependencies": {
         "@archoleat/commitlint-define-config": "^1.1.3",
-        "@archoleat/prettier-define-config": "^1.2.3",
+        "@archoleat/prettier-define-config": "^1.2.7",
         "@commitlint/cli": "^21.2.4",
         "@commitlint/config-conventional": "^21.2.4",
         "editorconfig-checker": "^7.0.0",
@@ -25,7 +25,7 @@
   "packages": {
     "@archoleat/commitlint-define-config": ["@archoleat/commitlint-define-config@1.1.3", "", { "peerDependencies": { "@commitlint/cli": "^19.0.0 || ^20.0.0 || ^21.0.0", "@commitlint/config-conventional": "^19.0.0 || ^20.0.0 || ^21.0.0", "@commitlint/types": "^19.0.0 || ^20.0.0 || ^21.0.0" } }, "sha512-wiXXmRoPCE0nDcAGQYg9xAE3hjfpGfjq0B2SiNyl+lyD5FeSngBn5qNqxYZuN5H7LbykATla0ngK+7/HisVzOA=="],
 
-    "@archoleat/prettier-define-config": ["@archoleat/prettier-define-config@1.2.3", "", { "peerDependencies": { "prettier": "^3.3.3" } }, "sha512-yr5QwZUz4R1qhwStfv+eWRiP/FYCVwLXp7V/O/WK+6r9geqMWPNs8iEQ5QPOVwFogQ8+UVFeRaYzLtZTV1w2gg=="],
+    "@archoleat/prettier-define-config": ["@archoleat/prettier-define-config@1.2.7", "", { "peerDependencies": { "prettier": "^3.3.3" } }, "sha512-iPgCBi4TBpl5M4EyEzkmwp3KPSFTRcJdMKX9PE/oFXCodfaPKSf+6aeG1dHT0sD+jsZftlK2zDKT5uPcZ58mTg=="],
 
     "@babel/code-frame": ["@babel/code-frame@7.29.7", "", { "dependencies": { "@babel/helper-validator-identifier": "^7.29.7", "js-tokens": "^4.0.0", "picocolors": "^1.1.1" } }, "sha512-Aup7aUOfpbAUg2ROOJN6Iw5f9DMBlzu0mIkm/malLQFN/YQgO48wCj0Kxa3sEHJvPVFg7siR+qRInwXd2qhQKw=="],
 
@@ -219,7 +219,7 @@
 
     "format": ["format@0.2.2", "", {}, "sha512-wzsgA6WOq+09wrU1tsJ09udeR/YZRaeArL9e1wPbFg3GG2yDnC2ldKpxs4xunpFF9DgqCqOIra3bc1HWrJ37Ww=="],
 
-    "fsevents": ["fsevents@2.3.3", "", { "os": "darwin", "hasInstallScript": true }, "sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw=="],
+    "fsevents": ["fsevents@2.3.3", "", { "os": "darwin" }, "sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw=="],
 
     "get-caller-file": ["get-caller-file@2.0.5", "", {}, "sha512-DyFP3BM/3YHTQOCUL/w0OZHR0lpKeGrxotcHWcqNEdnltqFwXVfhEBQ94eIo34AfQpo0rGki4cyIiftY06h2Fg=="],
 
